@@ -1,8 +1,12 @@
 import React from 'react'
+import ThemeMode from '../ThemeMode/ThemeMode'
 
 function ChatSection() {
   return (
-    <div>ChatSection</div>
+    <div className='chat-container'>
+      <ThemeMode/>``
+      ChatSection
+      </div>
   )
 }
 

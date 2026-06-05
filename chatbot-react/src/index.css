@@ -9,3 +9,21 @@
 #root{
     display: flex;
 }
+
+.lightmode{
+    /* -- : for defining a variable in css */
+    --color : black;
+    --background-color : white;
+    --btn-background-color : black;
+    --btn-color : white;
+    --hover-btn-background-color : gray;
+}
+
+.darkmode{
+    --color : white;
+    --background-color : black;
+    --btn-background-color : white;
+    --btn-color : black;
+    --hover-btn-background-color : gray;
+
+}

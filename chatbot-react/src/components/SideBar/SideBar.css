@@ -2,8 +2,8 @@
     padding: 20px 15px;
     height : 100vh;
     overflow: auto;
-    background-color: rgb(182, 85, 85);
-    color: white;
+    background-color: var(--background-color);
+    color: var(--color);
     display: flex;
     flex-direction: column;
     align-items: start;

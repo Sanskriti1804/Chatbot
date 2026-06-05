@@ -1,0 +1,6 @@
+.chat-container{
+    background-color: wheat;
+    height: 100vh;
+    /* takes all available space */
+    flex: 1;
+}
