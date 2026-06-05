@@ -1,0 +1,6 @@
+.sidebar-container{
+    padding: 20px 10px;
+    height : 100vh;
+    overflow: auto;
+    background-color: rgb(190, 36, 36);
+}
