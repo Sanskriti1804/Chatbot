@@ -23,6 +23,10 @@ function SideBar() {
             <VscChatSparkle />
             {extend?<p>Why am i so cool??</p>:null}
         </div>
+        <div className='user-container'>
+          <span className='user-logo'>S</span>
+          <span className='user-name'>Sanskriti</span>
+        </div>
     </div>
   )
 }

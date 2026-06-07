@@ -49,3 +49,21 @@
     border-radius: 12px;   
 }
 
+.user-container{
+    display: flex;
+    gap: 8px;
+    align-items: end;
+}
+
+.user-logo{
+    background-color: rgba(222, 134, 158, 1);
+    border-radius: 100px;
+    padding: 5px;
+    color: white;
+}
+
+.user-name{
+    color: rgba(222, 134, 158, 1);
+    font-size: 24px;
+}
+
